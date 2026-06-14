@@ -1,8 +1,8 @@
 #CONFIGURATION
-kernelsource=https://github.com/xxblebleblexx/moonbeam_gale_kernel.git # Must be edited
+kernelsource=https://github.com/r8ss/android_kernel_samsung # Must be edited
 kernelname=$(basename "$kernelsource" .git) # No need to edit
 branch_kernel=moonbeam # Must be edited
-defconfig_path=arch/arm64/configs/gale_defconfig # Must be edited
+defconfig_path=arch/arm64/configs/r8s_defconfig # Must be edited
 defconfig=${defconfig_path##*/}
 fast_path=$GITHUB_WORKSPACE # This where kernelsource saved
 hooks=manual #only manual hook/kprobes hook, must be edited
